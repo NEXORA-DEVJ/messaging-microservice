@@ -1,0 +1,25 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: messaging-microservice
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+messaging:
+  sms:
+    provider: ${SMS_PROVIDER:aws}
+
+aws:
+  region: ${AWS_REGION:us-east-1}
+
+jwt:
+  secret: ${JWT_SECRET:wnH5PzzK31r48puQaA0EcCdA9vGm5qDmDqfuqwfuLHA=}
